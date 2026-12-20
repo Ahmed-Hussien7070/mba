@@ -1,4 +1,4 @@
-const V = 'mba-review-v3';
+const V = 'mba-review-v4';
 const FILES = [
   "./",
   "./index.html",
