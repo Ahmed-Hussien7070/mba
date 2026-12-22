@@ -1,4 +1,4 @@
-const V = 'mba-review-v4';
+const V = 'mba-review-v11';
 const FILES = [
   "./",
   "./index.html",
@@ -6,14 +6,7 @@ const FILES = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
-  "./downloads/review-fn.docx",
-  "./downloads/review-fn.pdf",
-  "./downloads/review-hr.docx",
-  "./downloads/review-hr.pdf",
-  "./downloads/review-is.docx",
-  "./downloads/review-is.pdf",
-  "./downloads/review-mk.docx",
-  "./downloads/review-mk.pdf"
+  "./icons/apple-touch-icon.png"
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
